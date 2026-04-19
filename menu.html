@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PizzaCon — Меню</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">PizzaCon</a>
+
+            <nav class="nav">
+                <a href="menu.html" class="nav__link active">Меню</a>
+                <a href="about.html" class="nav__link">О нас</a>
+                <a href="contact.html" class="nav__link">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="menu-page">
+        <div class="container">
+            <section class="catalog-section">
+                <h1 class="catalog-title">Меню</h1>
+
+                <div class="catalog-grid">
+                    <label class="catalog-card">
+                        <input type="checkbox" class="pizza-check" value="Пепперони">
+                        <span class="check-mark"></span>
+                        <div class="catalog-card__image image-box">Пепперони</div>
+                        <h3>Пепперони</h3>
+                        <p class="price-tag">349 ₽</p>
+                    </label>
+
+                    <label class="catalog-card">
+                        <input type="checkbox" class="pizza-check" value="Черри & базилик">
+                        <span class="check-mark"></span>
+                        <div class="catalog-card__image image-box">Черри & базилик</div>
+                        <h3>Черри & базилик</h3>
+                        <p class="price-tag">469 ₽</p>
+                    </label>
+
+                    <label class="catalog-card">
+                        <input type="checkbox" class="pizza-check" value="Песто">
+                        <span class="check-mark"></span>
+                        <div class="catalog-card__image image-box">Песто</div>
+                        <h3>Песто</h3>
+                        <p class="price-tag">555 ₽</p>
+                    </label>
+
+                    <label class="catalog-card">
+                        <input type="checkbox" class="pizza-check" value="Мясное комбо">
+                        <span class="check-mark"></span>
+                        <div class="catalog-card__image image-box">Мясное комбо</div>
+                        <h3>Мясное комбо</h3>
+                        <p class="price-tag">479 ₽</p>
+                    </label>
+
+                    <label class="catalog-card">
+                        <input type="checkbox" class="pizza-check" value="Грибная">
+                        <span class="check-mark"></span>
+                        <div class="catalog-card__image image-box">Грибная</div>
+                        <h3>Грибная</h3>
+                        <p class="price-tag">389 ₽</p>
+                    </label>
+
+                    <label class="catalog-card">
+                        <input type="checkbox" class="pizza-check" value="С морепродуктами">
+                        <span class="check-mark"></span>
+                        <div class="catalog-card__image image-box">С морепродуктами</div>
+                        <h3>С морепродуктами</h3>
+                        <p class="price-tag">659 ₽</p>
+                    </label>
+                </div>
+
+                <div class="catalog-order">
+                    <button class="btn" id="orderSelectedBtn">Заказать выбранное</button>
+                </div>
+
+                <div class="success-order-card" id="successOrderCard">
+                    <div class="success-order-card__pizza">🍕</div>
+                    <div>
+                        <h3>Заказ успешно оформлен!</h3>
+                        <p id="selectedPizzasText">Вы выбрали пиццу.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p>© 2026 PizzaCon. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

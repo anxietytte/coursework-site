@@ -1,0 +1,585 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main {
+    flex: 1;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #222;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+    background-image:
+        linear-gradient(rgba(20, 25, 30, 0.75), rgba(20, 25, 30, 0.75)),
+        url("../images/hero-pizza.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header {
+    background: #d9d9d9;
+}
+
+.header__inner {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.nav {
+    display: flex;
+    gap: 35px;
+}
+
+.nav__link {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.nav__link:hover,
+.nav__link.active {
+    color: #444;
+}
+
+.hero {
+    min-height: calc(100vh - 82px - 70px);
+    display: flex;
+    align-items: center;
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url("../images/hero-pizza.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero__overlay {
+    width: 100%;
+    display: flex;
+}
+
+.hero__content {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    padding: 0 40px;
+}
+
+.hero__image-placeholder {
+    width: 100%;
+    max-width: 520px;
+    height: 420px;
+    border: 2px dashed rgba(255, 255, 255, 0.35);
+    display: block;
+}
+
+.hero-image-bg {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0.18)),
+        url("../images/hero-pizza.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero__text-block {
+    color: white;
+    max-width: 420px;
+}
+
+.hero__text-block h1 {
+    font-size: 54px;
+    margin-bottom: 32px;
+    font-weight: 500;
+}
+
+.hero__text-block p {
+    font-size: 26px;
+    line-height: 1.25;
+    margin-bottom: 38px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 42px;
+    border: none;
+    border-radius: 12px;
+    background: #d8d8d8;
+    color: #333;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #c7c7c7;
+}
+
+.menu-preview {
+    padding: 42px 0 60px;
+}
+
+.section-label {
+    color: #a6a6a6;
+    font-size: 20px;
+    margin-bottom: 10px;
+    padding-left: 4px;
+}
+
+.menu-layout {
+    display: grid;
+    grid-template-columns: 290px 1fr 290px;
+    gap: 28px;
+    align-items: start;
+}
+
+.menu-center {
+    background: #efefef;
+    padding: 24px 24px 30px;
+    min-height: 760px;
+    border: 1px solid #ddd;
+}
+
+.menu-center h2 {
+    text-align: center;
+    font-size: 56px;
+    margin-bottom: 22px;
+    font-weight: 500;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px 34px;
+}
+
+.pizza-card {
+    text-align: center;
+}
+
+.pizza-card h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    min-height: 28px;
+}
+
+.pizza-card h4 {
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.pizza-card__image {
+    width: 150px;
+    height: 190px;
+    margin: 0 auto;
+}
+
+.price-tag {
+    display: inline-block;
+    margin-top: 6px;
+    padding: 6px 14px;
+    border-radius: 10px;
+    background: #65717a;
+    color: white;
+    font-size: 18px;
+}
+
+.image-box {
+    background: #dcdcdc;
+    border: 2px dashed #9b9b9b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #555;
+    padding: 10px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.menu-side {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.side-card {
+    background: #f5eed7;
+    border: 1px solid #ddd2b8;
+    padding: 14px 14px 16px;
+    display: grid;
+    grid-template-columns: 28px 110px 1fr;
+    gap: 12px;
+    align-items: start;
+}
+
+.side-card__arrow {
+    font-size: 34px;
+    line-height: 1;
+    color: #111;
+}
+
+.side-card__image {
+    width: 110px;
+    height: 140px;
+}
+
+.side-card__content h3 {
+    font-size: 18px;
+    margin-bottom: 6px;
+}
+
+.side-card__content p {
+    font-size: 14px;
+    line-height: 1.25;
+    margin-bottom: 14px;
+}
+
+.small-btn {
+    display: inline-block;
+    border: none;
+    background: #65717a;
+    color: white;
+    border-radius: 10px;
+    padding: 9px 14px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.small-btn:hover {
+    background: #505961;
+}
+
+.menu-more {
+    margin-top: 32px;
+    text-align: center;
+}
+
+.footer {
+    background: #d9d9d9;
+    margin-top: auto;
+}
+
+.footer__inner {
+    min-height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 20px;
+}
+
+.simple-page {
+    padding: 60px 20px;
+    max-width: 800px;
+    margin: 60px auto;
+
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 16px;
+}
+
+.simple-page h1 {
+    color: #222;
+}
+
+.simple-page p {
+    color: #333;
+}
+
+/* MENU PAGE */
+
+.menu-page {
+    padding: 30px 0 50px;
+}
+
+.catalog-section {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 16px;
+    padding: 20px 24px 30px;
+}
+
+.catalog-title {
+    text-align: center;
+    font-size: 56px;
+    font-weight: 500;
+    margin-bottom: 26px;
+}
+
+.catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 34px 40px;
+}
+
+.catalog-card {
+    position: relative;
+    display: block;
+    text-align: center;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 14px;
+    transition: 0.3s;
+}
+
+.catalog-card:hover {
+    background: rgba(255, 255, 255, 0.55);
+}
+
+.catalog-card__image {
+    width: 170px;
+    height: 210px;
+    margin: 0 auto 10px;
+}
+
+.catalog-card h3 {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.pizza-check {
+    display: none;
+}
+
+.check-mark {
+    position: absolute;
+    top: 8px;
+    left: 18px;
+    width: 28px;
+    height: 28px;
+    border: 2px solid #444;
+    border-radius: 6px;
+    background: white;
+}
+
+.pizza-check:checked+.check-mark::after {
+    content: "✓";
+    position: absolute;
+    top: -3px;
+    left: 5px;
+    font-size: 22px;
+    font-weight: 700;
+    color: #222;
+}
+
+.pizza-check:checked~.catalog-card__image,
+.pizza-check:checked~h3,
+.pizza-check:checked~.price-tag {
+    transform: scale(1.02);
+}
+
+.catalog-order {
+    margin-top: 32px;
+    text-align: center;
+}
+
+.success-order-card {
+    display: none;
+    align-items: center;
+    gap: 18px;
+    background: linear-gradient(90deg, #212734, #10141d);
+    color: white;
+    border-radius: 22px;
+    padding: 18px 22px;
+    min-height: 110px;
+    max-width: 540px;
+    margin: 28px auto 0;
+}
+
+.success-order-card.show {
+    display: flex;
+}
+
+.success-order-card__pizza {
+    width: 74px;
+    height: 74px;
+    border-radius: 50%;
+    background: #f0a13e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    flex-shrink: 0;
+}
+
+.success-order-card h3 {
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+
+.success-order-card p {
+    font-size: 15px;
+    line-height: 1.35;
+}
+
+/* IMAGE NAMES */
+
+.hero-image-bg {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0.18)),
+        url("../images/hero-pizza.png");
+}
+
+.catalog-grid .catalog-card:nth-child(1) .catalog-card__image,
+.menu-grid .pizza-card:nth-child(1) .pizza-card__image,
+.menu-side .side-card:nth-child(1) .side-card__image {
+    background-image: url("../images/pepperoni.jpg");
+}
+
+.catalog-grid .catalog-card:nth-child(2) .catalog-card__image,
+.menu-grid .pizza-card:nth-child(2) .pizza-card__image,
+.menu-side .side-card:nth-child(2) .side-card__image {
+    background-image: url("../images/cherry-basil.jpg");
+}
+
+.catalog-grid .catalog-card:nth-child(3) .catalog-card__image,
+.menu-grid .pizza-card:nth-child(3) .pizza-card__image {
+    background-image: url("../images/pesto.jpg");
+}
+
+.catalog-grid .catalog-card:nth-child(4) .catalog-card__image,
+.menu-grid .pizza-card:nth-child(4) .pizza-card__image,
+.menu-side .side-card:nth-child(3) .side-card__image {
+    background-image: url("../images/meat-combo.jpg");
+}
+
+.catalog-grid .catalog-card:nth-child(5) .catalog-card__image,
+.menu-grid .pizza-card:nth-child(5) .pizza-card__image {
+    background-image: url("../images/mushroom.jpg");
+}
+
+.catalog-grid .catalog-card:nth-child(6) .catalog-card__image,
+.menu-grid .pizza-card:nth-child(6) .pizza-card__image {
+    background-image: url("../images/seafood.jpg");
+}
+
+@media (max-width: 1200px) {
+    .menu-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-center {
+        order: 1;
+    }
+
+    .menu-side {
+        order: 2;
+    }
+}
+
+@media (max-width: 900px) {
+    .hero__content {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding: 30px 20px;
+        min-height: auto;
+    }
+
+    .hero__text-block {
+        justify-self: start;
+    }
+
+    .hero__text-block h1 {
+        font-size: 42px;
+    }
+
+    .hero__text-block p {
+        font-size: 22px;
+    }
+
+    .menu-grid,
+    .catalog-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .header__inner {
+        flex-direction: column;
+        justify-content: center;
+        gap: 14px;
+        padding: 18px 20px;
+    }
+
+    .menu-grid,
+    .catalog-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .side-card {
+        grid-template-columns: 1fr;
+    }
+
+    .side-card__arrow {
+        display: none;
+    }
+
+    .side-card__image {
+        width: 100%;
+        height: 180px;
+    }
+
+    .pizza-card__image,
+    .catalog-card__image {
+        width: 100%;
+        max-width: 240px;
+        height: 220px;
+    }
+
+    .menu-center h2,
+    .catalog-title {
+        font-size: 42px;
+    }
+
+    .check-mark {
+        left: 10px;
+    }
+
+    .simple-page h1 {
+        margin-bottom: 25px !important;
+    }
+
+    .simple-page p:first-of-type {
+        margin-top: 15px;
+    }
+}
